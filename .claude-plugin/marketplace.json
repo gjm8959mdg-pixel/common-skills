@@ -1,0 +1,11 @@
+{
+  "name": "my-common-skills-market",
+  "owner": { "name": "gjm8959mdg-pixel" },
+  "plugins": [
+    {
+      "name": "my-common-skills",
+      "source": "./plugins/my-common-skills",
+      "description": "文章、スライド、議事録の共通ルール"
+    }
+  ]
+}
